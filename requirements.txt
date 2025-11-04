@@ -1,0 +1,27 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core
+python-dotenv==1.0.0
+gevent
+
+# Web
+Flask==2.3.3
+gunicorn==21.2.0
+
+# Image & Color Processing
+Pillow==10.1.0
+colorgram.py==1.2.0
+opencv-python-headless==4.8.1.78 # <== THÊM LẠI PHỤ THUỘC CỦA ULTRALYTICS
+
+# Machine Learning
+torch==2.3.0
+torchvision==0.18.0
+tensorflow-cpu==2.16.1
+h5py==3.11.0
+ultralytics==8.3.166
+ultralytics-thop==2.0.14
+
+# Utilities
+numpy==1.26.4
+requests==2.31.0
+webcolors==1.13
